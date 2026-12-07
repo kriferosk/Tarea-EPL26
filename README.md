@@ -18,3 +18,5 @@ mvn test
 ```
 
 El proyecto utiliza un hook `pre-commit` versionado en `.githooks` y un workflow de GitHub Actions en `.github/workflows/ci.yml`.
+
+Proyecto Maven configurado con Java 21 y JUnit 5.
